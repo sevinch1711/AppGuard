@@ -1,0 +1,5 @@
+{
+  "name": "AppGuard AI - Security Analyzer",
+  "description": "An intelligent mobile application security analyzer that evaluates permission risks, detects suspicious combinations, and provides AI-powered security reports using Gemini.",
+  "requestFramePermissions": []
+}
